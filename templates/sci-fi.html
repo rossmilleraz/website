@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="width=device-width,initial-scale=1" name="viewport">
+  <meta content="Sci-Fi Hidden Gems data analysis project by Ross Miller" name="description">
+  <meta name="google" content="notranslate" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./static/assets/apple-icon-180x180.png">
+  <link href="./static/assets/favicon.ico" rel="icon">
+
+  <title>Sci-Fi Hidden Gems | Ross Miller</title>
+
+  <link href="./static/main.3f6952e4.css" rel="stylesheet">
+</head>
+
+<body class="">
+<div id="site-border-left"></div>
+<div id="site-border-right"></div>
+<div id="site-border-top"></div>
+<div id="site-border-bottom"></div>
+
+<header>
+  <nav class="navbar navbar-fixed-top navbar-default">
+    <div class="container">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar-collapse">
+        <ul class="nav navbar-nav">
+          <li><a href="./index.html" title="">01 : Home</a></li>
+          <li><a href="./works.html" title="">02 : Projects</a></li>
+          <li><a href="./about.html" title="">03 : About me</a></li>
+          <li><a href="./contact.html" title="">04 : Contact</a></li>
+        </ul>
+
+        <ul class="nav navbar-nav navbar-right navbar-small visible-md visible-lg">
+          <li><a href="./sci-fi.html" title="" class="active">001</a></li>
+          <li><a href="./steam-games.html" title="">002</a></li>
+          <li><a href="./nhl-draft.html" title="">003</a></li>
+          <li><a href="./airbnb.html" title="">004</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="section-container">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-8 col-md-offset-2">
+        <img src="./static/assets/images/Scifi-thumb.png" class="img-responsive" alt="Sci-Fi Hidden Gems project thumbnail">
+
+        <div class="card-container">
+          <div class="text-center">
+            <h1 class="h2">001 : Sci-Fi Hidden Gems</h1>
+          </div>
+
+          <h3>Project Overview</h3>
+          <p>
+            This project focused on finding underrated science fiction books using book rating data.
+            Instead of only looking at the most popular books, I wanted to identify books that had
+            strong ratings but did not receive as much attention from readers.
+          </p>
+
+          <h3>Business Question</h3>
+          <p>
+            Which science fiction books are highly rated but overlooked by most readers?
+          </p>
+
+          <h3>What I Did</h3>
+          <p>
+            I cleaned and filtered the dataset, isolated science fiction titles, compared average ratings
+            with rating counts, and created visualizations to separate popular books from underrated ones.
+            This helped turn a broad book dataset into a focused recommendation-style analysis.
+          </p>
+
+          <h3>Key Finding</h3>
+          <p>
+            The analysis showed that some sci-fi books had strong average ratings but far fewer total
+            ratings than better-known titles. These books stood out as potential hidden gems because they
+            combined quality with low visibility.
+          </p>
+
+          <blockquote>
+            <p>"The goal was to answer a simple question: which sci-fi books are highly rated but still flying under the radar?"</p>
+          </blockquote>
+
+          <p>
+            <strong>Tools Used:</strong> Python, Pandas, Matplotlib, Seaborn
+          </p>
+
+          <p>
+            <strong>Skills Shown:</strong> data cleaning, exploratory data analysis, filtering, visualization,
+            and turning a broad dataset into a focused business-style question.
+          </p>
+
+          <a href="https://github.com/rossmilleraz/Sci-Fi_hidden_gems_analysis" class="btn btn-default" target="_blank">View GitHub</a>
+          <a href="./works.html" class="btn btn-default">Back to Projects</a>
+        </div>
+      </div>
+
+      <div class="col-md-8 col-md-offset-2 section-container-spacer">
+        <div class="row">
+          <div class="col-xs-12 col-md-6">
+            <img src="./static/assets/images/sci-rating-dist.png" class="img-responsive" alt="Sci-Fi rating distribution chart">
+            <p>
+              This chart shows how sci-fi book ratings are distributed across the dataset.
+              It helped me understand the normal rating range before deciding what counted as
+              a high-rated book.
+            </p>
+          </div>
+
+          <div class="col-xs-12 col-md-6">
+            <img src="./static/assets/images/sci-fi-scatter.png" class="img-responsive" alt="Sci-Fi hidden gems scatter plot">
+            <p>
+              This scatter plot compares average rating against number of ratings.
+              Books with high ratings but lower rating counts were the strongest hidden gem candidates.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-8 col-md-offset-2">
+        <img src="./static/assets/images/sci-fi-author.png" class="img-responsive" alt="Sci-Fi hidden gems author results">
+        <p>
+          This author-level view helped summarize which authors appeared most often among the hidden gem results.
+          It adds context beyond individual books and shows whether certain authors were consistently underrated.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer class="footer-container text-center">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12">
+        <p>© Ross Miller | Data Analytics Portfolio</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function (event) {
+     navActivePage();
+  });
+</script>
+
+<script type="text/javascript" src="./static/main.70a66962.js"></script>
+</body>
+
+</html>
